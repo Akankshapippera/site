@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TrueSource | Marketing Attribution Research Portfolio</title>
+<meta name="description" content="TrueSource: a low-cost, rule-based marketing attribution platform for the Spend and Pray hot sauce brand. Master's Research Project, Saint Louis University. All data is synthetic.">
+<meta name="theme-color" content="#f4f7ff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f4f7ff'/%3E%3Cpath d='M8 9h16M16 9v15' stroke='%230891b2' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css">
+<script>document.documentElement.classList.add('js');</script>
+<noscript><style>.js .reveal{opacity:1!important;transform:none!important}#loader{display:none}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div id="loader" role="status" aria-live="polite"><div><div class="ring"></div><b>TrueSource</b><p>Loading research portfolio</p></div></div>
+
+<div id="bg"></div><div class="grid-bg"></div><div class="orb o1"></div><div class="orb o2"></div><canvas id="particles" aria-hidden="true"></canvas>
+
+<header class="top" id="top">
+  <a class="logo" href="#home" aria-label="TrueSource home">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset=".55" stop-color="#7c3aed"/><stop offset="1" stop-color="#0891b2"/></linearGradient></defs><rect x="2" y="2" width="36" height="36" rx="11" fill="none" stroke="url(#lg)" stroke-width="2.4"/><path d="M11 12h18M20 12v17" stroke="url(#lg)" stroke-width="3.6" stroke-linecap="round"/><circle cx="29" cy="29" r="3" fill="#22d3ee"/></svg>
+    TrueSource
+  </a>
+  <nav class="navlinks" aria-label="Primary">
+    <a href="#summary">Summary</a><a href="#problem">Problem</a><a href="#dashboard">Dashboard</a><a href="#solution">Solution</a><a href="#architecture">Architecture</a><a href="#kpis">KPIs</a><a href="#app">App</a><a href="#compare">Before / After</a>
+  </nav>
+  <div class="topbtns">
+    <button class="btn ghost sm menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drawer"><i data-lucide="menu"></i><span>Sections</span></button>
+    <button class="btn ghost sm" id="allBtn" aria-expanded="false" aria-controls="drawer"><i data-lucide="layout-grid"></i><span>All 19</span></button>
+    <button class="btn primary sm" id="presBtn"><i data-lucide="presentation"></i><span>Presentation Mode</span></button>
+  </div>
+</header>
+
+<div id="drawer" aria-label="All sections"><button class="btn ghost sm" id="drawerClose" style="position:fixed;right:20px;top:18px"><i data-lucide="x"></i>Close</button><ol id="drawerList"></ol></div>
+<nav id="railwrap" aria-label="Section progress"></nav>
+
+<main id="main">
+
+<!-- 1 HOME -->
+<section id="home" data-title="Home / Cover Page">
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-kicker"><i></i> Master's Research Project &middot; Scenario 5 &middot; Marketing Attribution</div>
+        <h1 class="title" aria-label="TrueSource"><span class="ln"><span class="grad" id="heroWord">TrueSource</span></span></h1>
+        <p class="tagline" id="tagline">Know where every sale comes from.</p>
+        <p class="intro">A low-cost, rule-based attribution platform for <b>Spend and Pray</b>, a solo-founder hot sauce brand that sets its marketing budget by gut feeling. Tag every channel, trace every order, and let five plain-English KPIs guide the next dollar. No machine learning. No paid software.</p>
+        <div class="team" aria-label="Team">
+          <span><i data-lucide="user-round"></i>Akanksha Pippera</span><span><i data-lucide="user-round"></i>Thanmayi Varma</span><span><i data-lucide="user-round"></i>Navya Sri Vadlakonda</span><span><i data-lucide="user-round"></i>Lahari Punjala</span>
+        </div>
+        <p class="small">Information Systems, Saint Louis University &middot; Instructor: Dr. Tatiana Cardona</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#summary" id="exploreBtn">Explore Project <i data-lucide="arrow-down"></i></a>
+          <a class="btn ghost" href="#app"><i data-lucide="play"></i>Try the prototype</a>
+          <span class="badge-syn"><i data-lucide="flask-conical"></i>All data is synthetic</span>
+        </div>
+        <div class="hero-stats">
+          <div class="hstat"><b data-count="2500">0</b><span>synthetic orders per year</span></div>
+          <div class="hstat"><b data-count="21.3" data-dec="1" data-suffix="%">0</b><span>revenue untraceable (2025)</span></div>
+          <div class="hstat"><b data-count="11.4" data-dec="1" data-suffix="%">0</b><span>after TrueSource (simulated)</span></div>
+          <div class="hstat"><b data-count="0" data-prefix="$">0</b><span>software budget</span></div>
+        </div>
+      </div>
+      <div class="scene" aria-hidden="true" id="scene">
+        <div class="ringx"></div><div class="ringx r2"></div>
+        <div class="cube-wrap">
+          <div class="face f1"><div><i data-lucide="qr-code"></i><br>Tag</div></div>
+          <div class="face f2"><div><i data-lucide="route"></i><br>Trace</div></div>
+          <div class="face f3"><div><i data-lucide="chart-no-axes-combined"></i><br>Measure</div></div>
+          <div class="face f4"><div><i data-lucide="lightbulb"></i><br>Decide</div></div>
+          <div class="face f5"></div><div class="face f6"></div>
+        </div>
+        <div class="float a"><span>Unattributed revenue</span><b>21.3% &rarr; 11.4%</b></div>
+        <div class="float b"><span>Return on marketing spend</span><b>3.56 &rarr; 4.63</b></div>
+        <div class="float c"><span>Dataset</span><b>Synthetic</b></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-ind" aria-hidden="true"><i></i>Scroll</div>
+</section>
+
+<!-- 2 EXEC SUMMARY -->
+<section id="summary" data-title="Executive Summary">
+  <div class="wrap">
+    <header class="sec-head reveal"><div class="eyebrow"><b>02</b> Executive Summary</div><h2>One fifth of the revenue has <span class="grad">no known source</span></h2></header>
+    <div class="two">
+      <div class="summary reveal" id="sumText">
+        <p>Spend and Pray is a small, solo-founder hot sauce brand that sells through four channels: paid social ads, influencer partnerships, farmers market booths and word of mouth. Every order lands in one online store that has no field showing where the customer came from, so the founder sets the marketing budget by gut feeling while advertising costs keep rising. In our synthetic current-state model of 2,500 orders, 19.4% of orders and 21.3% of revenue cannot be traced to any channel, and paid social takes the largest share of marketing cost ($4,555) while earning the lowest profit per order ($13.03).</p>
+        <p>We propose <b>TrueSource</b>, a low-cost attribution platform that first improves how each sale is traced to a channel and then supports budget decisions. Each channel gets its own tag: UTM links for paid social and influencers, QR and promo codes for the farmers market, and referral codes for word of mouth, with a one-click &ldquo;how did you hear about us&rdquo; question at checkout as a fallback. A KPI engine feeds a web dashboard with five KPIs, and a rule-based Budget Advisor gives plain-English guidance. It uses no machine learning and no paid software.</p>
+        <p>To estimate the impact, we simulated a second year of 2,500 orders using two research-based changes. After TrueSource, unattributed revenue falls from 21.3% to 11.4% and return on marketing spend rises from 3.56 to 4.63 (+29.9%), while discounting and repeat rate stay about the same, as expected. These results come from a model, not real sales, and part of the return gain is better attribution rather than new profit. A pilot with real tagged orders is the next step.</p>
+        <p class="wc" id="wc"></p>
+      </div>
+      <div class="grid reveal" style="gap:16px">
+        <div class="card glow"><div class="ic"><i data-lucide="eye-off"></i></div><h4>The problem</h4><p>No field in the store says which channel produced an order, so budget moves are guesses.</p></div>
+        <div class="card glow"><div class="ic"><i data-lucide="qr-code"></i></div><h4>The solution</h4><p>Tag every channel, capture the tag at checkout, and measure five KPIs with open if-then rules.</p></div>
+        <div class="card glow"><div class="ic"><i data-lucide="trending-up"></i></div><h4>The simulated result</h4><p>Unattributed revenue 21.3% &rarr; 11.4%. Return on marketing spend +29.9%. Two controls stay flat.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 PROBLEM -->
+<section id="problem" data-title="Problem Context & Stakeholders">
+  <div class="wrap">
+    <header class="sec-head reveal"><div class="eyebrow"><b>03</b> Problem Context &amp; Stakeholders</div><h2>Spend and Pray: <span class="grad">spending on gut feeling</span></h2><p class="lead">A solo-founder food brand with no analytics staff, no budget for paid software, and advertising costs that keep rising. Every wrongly placed dollar matters.</p></header>
+    <div class="grid g3">
+      <div class="card glow reveal"><div class="stat-big"><span data-count="486">0</span></div><h4>of 2,500 orders have no channel</h4><p>19.4% of orders in Dataset 1 (2025) carry no known source.</p></div>
+      <div class="card glow reveal"><div class="stat-big"><span data-count="21.3" data-dec="1" data-suffix="%">0</span></div><h4>of net revenue is unexplained</h4><p>The untraceable group looks better than it is: no marketing cost is charged to it.</p></div>
+      <div class="card glow reveal"><div class="stat-big"><span data-count="68" data-suffix="%">0</span> <span class="mute" style="font-size:.5em">vs</span> <span data-count="21" data-suffix="%">0</span></div><h4>paid social: cost share vs profit share</h4><p>The largest marketing cost earns the smallest share of profit.</p></div>
+    </div>
+    <div class="two" style="margin-top:34px">
+      <div class="reveal">
+        <h3>Problem statement</h3>
+        <p style="margin-top:10px">The founder cannot tell which marketing channel earns each sale, so the monthly budget is set by gut feeling and there is no evidence to confirm which channel deserves credit. The two channels that are hardest to track, the farmers market and word of mouth, bring the most repeat customers (57.0% and 48.1%, against 20.3% for paid social).</p>
+        <p style="margin-top:12px">The problem hits three business goals: <b>cost efficiency</b>, <b>revenue growth</b> and <b>strategic credibility</b> with future investors and partners.</p>
+        <h3 style="margin-top:26px">Scope</h3>
+        <div class="grid g2" style="margin-top:12px">
+          <div class="card"><span class="tag g">In scope</span><ul class="clean" style="margin-top:12px"><li>One online store, four existing channels</li><li>Synthetic dataset and repeatable scoring</li><li>Dashboard and five KPIs on free tools</li></ul></div>
+          <div class="card"><span class="tag p">Out of scope</span><ul class="clean" style="margin-top:12px"><li>Ad-platform integrations</li><li>Product, supply chain, payments</li><li>Any new channel</li></ul></div>
+        </div>
+      </div>
+      <div class="reveal">
+        <h3>Stakeholders</h3>
+        <div class="grid" style="gap:14px;margin-top:12px">
+          <div class="card"><div class="ic"><i data-lucide="chef-hat"></i></div><h4>Founder (primary user)</h4><p><b>Pain:</b> budget set by gut feeling; cannot prove which channel works.<br><b>Needs:</b> one affordable view of all four channels and plain-English advice.</p></div>
+          <div class="card"><div class="ic"><i data-lucide="shopping-bag"></i></div><h4>Customers</h4><p><b>Pain:</b> codes and links must be easy to use at checkout.<br><b>Needs:</b> a quick, optional, one-click question.</p></div>
+          <div class="card"><div class="ic"><i data-lucide="handshake"></i></div><h4>Channel partners</h4><p>Influencers, booth helpers, referrers. <b>Pain:</b> orders they drive may go uncredited. <b>Needs:</b> a link and code that credit their orders.</p></div>
+          <div class="card"><div class="ic"><i data-lucide="landmark"></i></div><h4>Future investors and partners</h4><p><b>Pain:</b> marketing decisions cannot be explained. <b>Needs:</b> evidence for every budget move.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 RESEARCH -->
+<section id="research" data-title="Research & Insights">
+  <div class="wrap">
+    <header class="sec-head reveal"><div class="eyebrow"><b>04</b> Research &amp; Insights</div><h2>Five findings that <span class="grad">shaped the design</span></h2><p class="lead">Phase 1 used 18 verified sources from publishers such as McKinsey, Google, HubSpot, Shopify, Nielsen, Apple and EMARKETER, plus peer-reviewed research. Each finding below changed a design decision.</p></header>
+    <div class="grid g3" id="findings">
+      <article class="card glow reveal"><div class="ic"><i data-lucide="route"></i></div><h3>Beyond last click</h3><p>Google Ads Help (n.d.) describes a move from last-click credit toward models that credit several touches, because journeys have many touchpoints.</p><div class="pill-row"><span class="tag">Design effect</span></div><p class="small" style="margin-top:8px">We model about one in five orders as having no known source.</p></article>
+      <article class="card glow reveal"><div class="ic"><i data-lucide="shield-check"></i></div><h3>Privacy shifts data to first party</h3><p>Apple's App Tracking Transparency asks permission before an app tracks people across other companies' apps and sites (Apple, n.d.).</p><div class="pill-row"><span class="tag">Design effect</span></div><p class="small" style="margin-top:8px">Rely on our own promo codes and UTM links, not third-party tracking.</p></article>
+      <article class="card glow reveal"><div class="ic"><i data-lucide="message-circle-heart"></i></div><h3>Word of mouth: trusted, invisible</h3><p>84% of global respondents trust recommendations from people they know most (Nielsen, 2013); referred customers make 31% to 57% more referrals (Gershon &amp; Jiang, 2024). Yet word of mouth leaves no digital trail.</p><div class="pill-row"><span class="tag">Design effect</span></div><p class="small" style="margin-top:8px">Referral codes and a checkout question.</p></article>
+      <article class="card glow reveal"><div class="ic"><i data-lucide="link"></i></div><h3>Low-cost tagging exists</h3><p>UTM links and unique promo codes give small businesses channel-level attribution without paid software (Mineo, 2025; Son, 2026). QR codes can carry the tag from a printed booth sign.</p><div class="pill-row"><span class="tag">Design effect</span></div><p class="small" style="margin-top:8px">Universal Capture Layer with a $0 tool stack.</p></article>
+      <article class="card glow reveal"><div class="ic"><i data-lucide="megaphone"></i></div><h3>Influencer returns are hard to prove</h3><p>Only 46% of marketers use conversions and 44% use sales as influencer success metrics (EMARKETER, n.d.). Integrated analytics can free up 15 to 20 percent of marketing spend (Bhandari et al., 2014).</p><div class="pill-row"><span class="tag">Design effect</span></div><p class="small" style="margin-top:8px">Profit and return per channel, with a rule-based advisor.</p></article>
+      <article class="card glow reveal" style="border-color:rgba(8,145,178,.5)"><div class="ic"><i data-lucide="database"></i></div><h3>Evidence from our own data</h3><p>Return on marketing spend is <b>15.7</b> for the farmers market but <b>1.97</b> for paid social. Repeat rates: farmers market 57.0%, word of mouth 48.1%, paid social 20.3%.</p><p class="small" style="margin-top:8px">A tagging solution is more defensible than moving money before the data is trustworthy.</p></article>
+    </div>
+    <div class="card reveal" style="margin-top:26px"><h4>Research methodology</h4>
+      <ol class="steps" style="margin-top:14px">
+        <li><div><b>Source collection</b><span class="mute">Phase 1 gathered 18 verified sources and kept only those whose claims we could check on the page.</span></div></li>
+        <li><div><b>Finding to design decision</b><span class="mute">Each finding became either a tagging method, a KPI or a data-generation rule.</span></div></li>
+        <li><div><b>Synthetic data</b><span class="mute">Without real sales data we generated 2,500 orders with 22 variables, using 12 sourced rules.</span></div></li>
+        <li><div><b>Simulation</b><span class="mute">A second dataset changes only two inputs, each tied to named research, and recalculates every KPI with the same formulas.</span></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 5 DASHBOARD & DATA ANALYSIS -->
+<section id="dashboard" data-title="Dashboard & Data Analysis">
+  <div class="wrap">
+    <header class="sec-head reveal"><div class="eyebrow"><b>05</b> Dashboard &amp; Data Analysis</div><h2>Explore the <span class="grad">synthetic data</span></h2><p class="lead">Every number below is calculated live in your browser from the two synthetic datasets (2,500 orders each). Change a filter and the KPIs, charts, interpretations and tables recalculate.</p><p style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><span class="badge-syn"><i data-lucide="flask-conical"></i>Synthetic data. Not real sales.</span><a class="btn ghost sm" href="dashboard.html" target="_blank" rel="noopener"><i data-lucide="layout-dashboard"></i>Open the team dashboard <i data-lucide="external-link"></i></a></p></header>
+
+    <div class="tabs reveal" role="tablist" aria-label="Dataset documentation" id="dtabs">
+      <button role="tab" class="on" data-p="p1">Methodology</button><button role="tab" data-p="p2">Generation rules</button><button role="tab" data-p="p3">Variables</button><button role="tab" data-p="p4">Assumptions</button><button role="tab" data-p="p5">Validation</button><button role="tab" data-p="p6">Why it supports the solution</button>
+    </div>
+    <div class="reveal" style="margin-bottom:46px">
+      <div class="panel on" id="p1"><div class="grid g3">
+        <div class="card"><div class="ic"><i data-lucide="ban"></i></div><h4>Why synthetic</h4><p>We had no access to real sales data and no attribution software, so we generated a synthetic dataset in Python (pandas and numpy). Every figure in this site is labelled synthetic.</p></div>
+        <div class="card"><div class="ic"><i data-lucide="table-2"></i></div><h4>Dataset 1: current state</h4><p>Calendar year 2025, 2,500 orders, 22 variables, 2025-01-01 to 2025-12-28. Built from 12 sourced rules, none random.</p></div>
+        <div class="card"><div class="ic"><i data-lucide="sparkles"></i></div><h4>Dataset 2: after TrueSource</h4><p>Calendar year 2026, 2,500 orders, 22 variables. Resampled from Dataset 1 within each channel, dates shifted 365 days, and only two inputs changed.</p></div>
+      </div></div>
+      <div class="panel" id="p2"><div class="grid g2" id="rulesGrid"></div></div>
+      <div class="panel" id="p3"><p class="mute" style="margin-bottom:14px">22 variables: one fact table plus four lookup tables (customers, channels, promo codes, campaigns). Highlighted fields feed the five KPIs.</p><div class="vars" id="varsGrid"></div><div class="card diagram reveal" style="margin-top:20px" data-zoom="erd.jpg"><img src="erd.jpg" alt="Entity relationship diagram of the 22-variable dataset" loading="lazy"></div></div>
+      <div class="panel" id="p4"><ul class="clean card" style="padding:26px 26px 26px 26px;gap:12px">
+        <li><b>One store, four channels</b> and one calendar year per dataset.</li><li><b>Profit</b> = net revenue &minus; cost of goods &minus; allocated marketing cost, in every row.</li>
+        <li><b>Ad budgets are fixed</b> in the simulation, so part of the return gain is better credit, not new profit.</li><li><b>Dataset 2 is one simulated run</b>, not a forecast.</li>
+        <li>The <b>44% checkout response rate</b> is the optimistic end of the research range; at 25% we estimate KPI 1 would be about 16%.</li><li>The McKinsey evidence comes mostly from large firms, so we used the <b>low end</b> (9%) of the 10 to 20% range.</li></ul></div>
+      <div class="panel" id="p5"><div class="grid g3">
+        <div class="card"><div class="ic"><i data-lucide="circle-check"></i></div><h4>Integrity</h4><p>Every column has zero nulls and every Transaction ID is unique.</p></div>
+        <div class="card"><div class="ic"><i data-lucide="calculator"></i></div><h4>Arithmetic</h4><p>Gross = units &times; price, net = gross &times; (1 &minus; discount), profit = net &minus; cost of goods &minus; marketing cost, recomputed for all 2,500 rows in both datasets.</p></div>
+        <div class="card"><div class="ic"><i data-lucide="scan-search"></i></div><h4>Rule checks</h4><p>The UTM rule was checked row by row. KPIs agree between pandas, live Excel formulas and this site's JavaScript. Dataset 2 shows no negative values and unchanged price, unit and discount averages.</p></div>
+      </div></div>
+      <div class="panel" id="p6"><div class="grid g2">
+        <div class="card"><h4>It exposes the blind spot</h4><p>The 19.4% unattributed share and the cost-versus-profit gap per channel are visible only because the data was built to the research benchmarks.</p></div>
+        <div class="card"><h4>It feeds every rule</h4><p>The Budget Advisor's five rules (A0 to A4) fire on exactly these columns: channel, cost, profit, discount and repeat flag.</p></div>
+        <div class="card"><h4>It allows a fair test</h4><p>Because Dataset 2 shares the same 22 columns and formulas, any KPI change is traceable to the two inputs we changed.</p></div>
+        <div class="card"><h4>It keeps controls honest</h4><p>KPI 4 (discount give-away) and KPI 5 (repeat rate) should stay about the same. They do, which is evidence the simulation did not change what it should not.</p></div>
+      </div></div>
+    </div>
+
+    <h3 class="reveal" style="margin-bottom:14px">Interactive analytics dashboard</h3>
+    <div class="filters reveal" id="filters" role="group" aria-label="Dashboard filters">
+      <div class="fgroup"><label>Dataset</label><div class="seg" id="fSet"><button class="on" data-v="D1">2025 original</button><button data-v="D2">2026 simulated</button></div></div>
+      <div class="fgroup"><label for="fM0">Date range (months)</label><div class="mrange"><select id="fM0" aria-label="From month"></select><span>to</span><select id="fM1" aria-label="To month"></select></div></div>
+      <div class="fgroup"><label for="fDev">Device</label><select id="fDev"><option value="-1">All devices</option></select></div>
+      <div class="fgroup"><label for="fReg">Region</label><select id="fReg"><option value="-1">All regions</option></select></div>
+      <div class="fgroup" style="grid-column:span 2"><label>Channels</label><div class="chips" id="fCh"></div></div>
+      <div class="fgroup" style="align-self:end"><button class="btn ghost sm" id="fReset"><i data-lucide="rotate-ccw"></i>Reset filters</button></div>
+    </div>
+    <p class="small mute" id="fSummary" aria-live="polite" style="margin-bottom:14px"></p>
+    <div class="kpis" id="kpiRow"></div>
+
+    <div class="charts" id="charts">
+      <div class="cc wide"><h4>1. Unattributed revenue by month, 2025 vs 2026</h4><div class="sub">Share of net revenue with no known channel. Respects date, device and region filters; ignores the channel filter.</div><div class="cbox"><canvas id="c1" role="img" aria-label="Line chart of unattributed revenue percentage by month for 2025 and 2026"></canvas></div>
+        <div class="notes"><div><b>Interpretation:</b> <span id="r1"></span></div><div><b>Business insight:</b> In 2025 the share peaks in February (36.4%) and November (30.0%). Holiday weeks are where untagged orders concentrate, so the checkout question matters most there.</div><div><b>Link to the problem:</b> This is KPI 1, the founder's blind spot made visible month by month.</div></div></div>
+      <div class="cc"><h4>2. Share of marketing cost vs share of profit</h4><div class="sub">By channel, for the selected dataset and filters.</div><div class="cbox"><canvas id="c2" role="img" aria-label="Grouped bar chart of cost share versus profit share by channel"></canvas></div>
+        <div class="notes"><div><b>Interpretation:</b> <span id="r2"></span></div><div><b>Business insight:</b> In full-year 2025 paid social takes 68% of marketing cost but earns 21% of profit. That gap fires Budget Advisor rule A2.</div><div><b>Link to the problem:</b> Budget is placed by gut feeling; this shows where it does not pay back.</div></div></div>
+      <div class="cc"><h4>3. Order mix by channel</h4><div class="sub">Share of orders. Hover a slice for counts.</div><div class="cbox"><canvas id="c3" role="img" aria-label="Donut chart of order share by channel"></canvas></div>
+        <div class="notes"><div><b>Interpretation:</b> <span id="r3"></span></div><div><b>Business insight:</b> A grey slice is revenue the founder cannot credit to any channel. TrueSource exists to shrink it.</div><div><b>Link to the problem:</b> Orders with no source are the root of the attribution gap.</div></div></div>
+      <div class="cc wide"><h4>4. Net revenue by month and channel</h4><div class="sub">Stacked area, selected dataset. Grey is unattributed revenue.</div><div class="cbox"><canvas id="c4" role="img" aria-label="Stacked area chart of monthly net revenue by channel"></canvas></div>
+        <div class="notes"><div><b>Interpretation:</b> <span id="r4"></span></div><div><b>Business insight:</b> Revenue is seasonal, and the grey band is thickest in the same months where KPI 1 peaks. Tagging effort should be planned ahead of those months.</div><div><b>Link to the problem:</b> Shows how much money sits in the unattributed band each month.</div></div></div>
+      <div class="cc"><h4>5. Heatmap: orders by channel and month</h4><div class="sub">Darker = more orders. Feeds the Seasonal Planner.</div><div id="heat" class="heat" role="img" aria-label="Heatmap of orders by channel and month"></div><div class="legend-grad"><span>fewer</span><i></i><span>more orders</span></div>
+        <div class="notes"><div><b>Interpretation:</b> <span id="r5"></span></div><div><b>Business insight:</b> Each channel has its own busy season, so a flat monthly budget wastes money in quiet months.</div><div><b>Link to the problem:</b> Timing is part of "which channel earns the sale".</div></div></div>
+      <div class="cc"><h4>6. Distribution of profit per order</h4><div class="sub">Count of orders in each $10 profit band, selected dataset.</div><div class="cbox"><canvas id="c6" role="img" aria-label="Histogram of profit per order"></canvas></div>
+        <div class="notes"><div><b>Interpretation:</b> <span id="r6"></span></div><div><b>Business insight:</b> Most orders earn a small positive profit; a thin tail of high-value orders lifts the average. Averages alone hide this spread.</div><div><b>Link to the problem:</b> KPI 2 (profit per order) is only meaningful when its spread is visible.</div></div></div>
+      <div class="cc"><h4>7. Return on marketing spend, 2025 vs 2026</h4><div class="sub">Profit &divide; marketing cost, channels that carry ad cost. Both datasets, same filters.</div><div class="cbox"><canvas id="c7" role="img" aria-label="Bar chart comparing return on marketing spend by channel for 2025 and 2026"></canvas></div>
+        <div class="notes"><div><b>Interpretation:</b> <span id="r7"></span></div><div><b>Business insight:</b> Paid social and influencer returns rise when the same money is spread over the orders they really brought. Part of this is better credit, not new profit.</div><div><b>Link to the problem:</b> This is KPI 3, the budget-efficiency answer the founder lacked.</div></div></div>
+      <div class="cc"><h4>8. Repeat customer rate by channel</h4><div class="sub">Share of orders from returning customers.</div><div class="cbox"><canvas id="c8" role="img" aria-label="Horizontal bar chart of repeat customer rate by channel"></canvas></div>
+        <div class="notes"><div><b>Interpretation:</b> <span id="r8"></span></div><div><b>Business insight:</b> The cheapest channels bring the most loyal customers (farmers market 57.0%, word of mouth 48.1% in 2025). They are also the hardest to track, which is why they get QR and referral codes.</div><div><b>Link to the problem:</b> Untracked channels risk being undervalued and defunded.</div></div></div>
+    </div>
+
+    <div class="grid g2" style="margin-top:22px">
+      <div class="cc"><h4>Channel scorecard</h4><div class="sub">Recalculates with every filter. Click a header to sort.</div><div class="tablewrap"><table class="t" id="tScore"></table></div></div>
+      <div class="cc"><h4>Order explorer</h4><div class="sub">Search by channel, region, device, month (e.g. "nov") or date (e.g. "03-14").</div>
+        <div style="margin-bottom:10px"><label class="sr" for="fSearch">Search orders</label><input type="search" id="fSearch" placeholder="Search orders: influencer, west, mobile, nov..."></div>
+        <div class="tablewrap"><table class="t" id="tOrders"></table></div><p class="small mute" id="tCount" style="margin-top:8px"></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 DATA FLOW -->
+<section id="dataflow" data-title="Data Flow Explanation">
+  <div class="wrap">
+    <header class="sec-head reveal"><div class="eyebrow"><b>06</b> Data Flow Explanation</div><h2>From research rule to <span class="grad">founder decision</span></h2><p class="lead">Two flows matter: how the synthetic data was built, and how a real order would travel through TrueSource. Click any node.</p></header>
+    <div class="tabs reveal" id="ftabs" role="tablist"><button class="on" data-f="f1" role="tab">How the data was built</button><button data-f="f2" role="tab">How an order flows</button></div>
+    <div class="card flow reveal"><div id="flowHost"></div><div class="infobox" id="flowInfo" aria-live="polite"><b>Select a node.</b> <span class="mute">Each step shows what goes in, what comes out and who is responsible.</span></div></div>
+    <ol class="steps reveal" id="flowSteps" style="margin-top:20px"></ol>
+  </div>
+</section>
+
+<!-- 7 SOLUTION -->
+<section id="solution" data-title="Proposed Solution">
+  <div class="wrap">
+    <header class="sec-head reveal"><div class="eyebrow"><b>07</b> Proposed Solution</div><h2>Meet <span class="grad">TrueSource</span></h2><p class="lead">A web-based attribution and reporting prototype with three role views (Founder, Customer, Channel Partner) and six functional components. All tools are free.</p></header>
+    <h3 class="reveal" style="margin-bottom:14px">Key components</h3>
+    <div class="grid g3">
+      <div class="card glow reveal"><div class="ic"><i data-lucide="qr-code"></i></div><h4>Universal Capture Layer</h4><p>Generates a channel-specific UTM link, QR code and promo code, or referral code, and saves it in a tag library.</p></div>
+      <div class="card glow reveal"><div class="ic"><i data-lucide="message-square-text"></i></div><h4>Checkout fallback</h4><p>An optional one-click "how did you hear about us" question for orders that arrive with no tag.</p></div>
+      <div class="card glow reveal"><div class="ic"><i data-lucide="git-merge"></i></div><h4>Channel Resolver</h4><p>Assigns each order a channel in a fixed order: tag or code, then checkout answer, then an honest "Unattributed".</p></div>
+      <div class="card glow reveal"><div class="ic"><i data-lucide="cpu"></i></div><h4>KPI engine</h4><p>Calculates five KPIs by channel and by month. Offline in Python and pandas for the datasets; in JavaScript in the prototype.</p></div>
+      <div class="card glow reveal"><div class="ic"><i data-lucide="layout-dashboard"></i></div><h4>Dashboard</h4><p>Chart.js views for the founder, including a before-and-after comparison and plain-language decisions.</p></div>
+      <div class="card glow reveal"><div class="ic"><i data-lucide="scale"></i></div><h4>Advisor, Planner, Radar</h4><p>Budget Advisor (rules A0 to A4), Seasonal Planner (when each channel is busiest) and Loyalty Radar (which channels bring customers back).</p></div>
+    </div>
+    <div class="two" style="margin-top:44px">
+      <div class="reveal"><h3>Main features</h3><ul class="clean" style="margin-top:14px"><li><b>Tag Builder</b> with tracking link and scannable QR code per tag</li><li><b>Five KPIs</b> with plain-language explanations</li><li><b>Budget Advisor</b> with adjustable thresholds</li><li><b>Before/after view</b> on one scale starting at zero</li><li><b>Seasonal Planner</b> and <b>Loyalty Radar</b></li><li><b>Guided tutorial</b> for a founder with no analytics training</li></ul></div>
+      <div class="reveal"><h3>User roles</h3><div class="grid" style="gap:12px;margin-top:14px">
+        <div class="card" style="padding:16px"><b style="color:#fff">Founder</b><p>Reviews the KPIs weekly, reads the advisor, decides on budget.</p></div>
+        <div class="card" style="padding:16px"><b style="color:#fff">Customer</b><p>Uses a code or link, optionally answers the checkout question.</p></div>
+        <div class="card" style="padding:16px"><b style="color:#fff">Channel Partner</b><p>Gets a link and code so the orders they drive are credited.</p></div></div></div>
+    </div>
+    <h3 class="reveal" style="margin:44px 0 14px">System workflow</h3>
+    <div class="card reveal"><div class="wf" id="wf"></div></div>
+    <h3 class="reveal" style="margin:44px 0 14px">Budget Advisor: five open rules</h3>
+    <div class="grid g5" id="advRules"></div>
+    <div class="two" style="margin-top:44px">
+      <div class="reveal card glow"><h3>How it addresses the problem</h3><ul class="clean" style="margin-top:14px"><li>Tags and checkout question <b>shrink the unattributed share</b>.</li><li>Cost and profit per channel show <b>where money pays back</b>.</li><li>Open rules let the founder <b>explain every budget move</b>.</li><li>Rule-based, not machine learning: 2,500 synthetic orders cannot support a trained model, and the founder can read and change every rule.</li></ul></div>
+      <div class="reveal card glow"><h3>Expected outcomes</h3><ul class="clean" style="margin-top:14px"><li>Unattributed revenue <b>21.3% &rarr; 11.4%</b> (simulated)</li><li>Return on marketing spend <b>3.56 &rarr; 4.63</b> (simulated)</li><li>Discount give-away and repeat rate <b>stay about the same</b> (controls)</li><li>A $0 budget and advice the founder can explain</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 EA -->
+<section id="architecture" data-title="Enterprise Architecture">
+  <div class="wrap">
+    <header class="sec-head reveal"><div class="eyebrow"><b>08</b> Enterprise Architecture</div><h2>Four TOGAF layers, <span class="grad">one clear target state</span></h2><p class="lead">Following the TOGAF layers used in Module 1, the target architecture has a business, data, application and technology layer, plus a roadmap.</p></header>
+    <div class="grid g4">
+      <div class="card glow reveal"><span class="tag">Business</span><h4 style="margin-top:12px">Actors and process</h4><p>Solo founder, customers, channel contributors. Five steps: tag each channel, customers order, tag captured at checkout, founder reviews the weekly dashboard, founder makes a budget decision.</p></div>
+      <div class="card glow reveal"><span class="tag v">Data</span><h4 style="margin-top:12px">Entities and KPIs</h4><p>Sales_Transactions, Customers, Channels, Promo_Codes, Campaigns; tagging data (UTM links, QR and promo codes, referral codes, fallback answers) and five derived KPIs.</p></div>
+      <div class="card glow reveal"><span class="tag g">Application</span><h4 style="margin-top:12px">Capture to advice</h4><p>Universal Capture Layer and checkout fallback feed the KPI engine, which feeds the dashboard, Budget Advisor, Seasonal Planner and Loyalty Radar.</p></div>
+      <div class="card glow reveal"><span class="tag a">Technology</span><h4 style="margin-top:12px">Free stack</h4><p>Python and pandas, JSON and Excel, HTML, CSS and JavaScript, Chart.js, a QR generator, GitHub Pages and a web browser.</p></div>
+    </div>
+    <div class="card diagram reveal" data-zoom="ea.jpg" tabindex="0" role="button" aria-label="Open the full enterprise architecture diagram" style="margin-top:22px"><img src="ea.jpg" alt="TrueSource enterprise architecture diagram" loading="lazy"></div><p class="small mute" style="margin-top:8px">Our enterprise architecture diagram. Click to open full size.</p>
+    <div class="card reveal" style="margin-top:22px"><h4>Roadmap</h4><div class="phases" id="prod">
+      <div class="phase now"><small>Now</small><b>Prototype</b><span class="mute small">Static app, synthetic data, rule-based advisor.</span></div>
+      <div class="phase"><small>Next</small><b>Pilot tagging</b><span class="mute small">Real UTM links, QR codes and referral codes on live orders.</span></div>
+      <div class="phase"><small>Then</small><b>Real data</b><span class="mute small">Replace synthetic data with the store's real orders.</span></div>
+      <div class="phase"><small>Ongoing</small><b>Governance</b><span class="mute small">Review advisor thresholds with the founder each quarter.</span></div></div></div>
+  </div>
+</section>
+
+<!-- 9 EA DIAGRAM -->
+<section id="diagram" data-title="Enterprise Architecture Diagram">
+  <div class="wrap">
+    <header class="sec-head reveal"><div class="eyebrow"><b>09</b> Enterprise Architecture Diagram</div><h2>The system, <span class="grad">layer by layer</span></h2><p class="lead">Hover, focus or click a component to read what it does. Moving dots show how data travels. Solid boxes exist in the prototype; dashed boxes are roadmap or out of scope.</p></header>
+    <h3 class="reveal" style="margin:0 0 14px">Enterprise architecture diagram (our original)</h3>
+    <div class="card diagram reveal" data-zoom="ea.jpg" tabindex="0" role="button" aria-label="Open the full TOGAF diagram"><img src="ea.jpg" alt="TrueSource TOGAF layered target architecture diagram: business, data, application, technology and roadmap" loading="lazy"></div>
+    <p class="small mute" style="margin-top:10px">Click the diagram to open it full size.</p>
+  </div>
+    <h3 class="reveal" style="margin:44px 0 14px">Interactive view</h3>
+    <div class="arch-wrap">
+      <div class="card arch-svg reveal"><div id="archHost"></div>
+        <div class="legend-i"><span><i></i>In the prototype</span><span><i class="f"></i>Roadmap or out of scope</span><span style="color:#0e7490">&bull;&bull;&bull; data flow</span></div></div>
+      <aside class="card glow layerinfo reveal" aria-live="polite" id="archInfo"><span class="tag" id="aiLayer">Select a component</span><h3 id="aiTitle" style="margin-top:12px">TrueSource architecture</h3><p id="aiText">Eight layers: users, frontend, processing, data, analytics, security, integrations and hosting. The prototype has no server backend and no APIs; it runs as static files on GitHub Pages and the browser does the processing.</p></aside>
+    </div>
+</section>
+
+<!-- 10 KPIs -->
+<section id="kpis" data-title="KPIs">
+  <div class="wrap">
+    <header class="sec-head reveal"><div class="eyebrow"><b>10</b> KPIs</div><h2>Five KPIs, <span class="grad">three to move, two to check</span></h2><p class="lead">KPI 1 to 3 are what TrueSource is built to improve. KPI 4 and 5 are controls that should stay about the same, which lets us check that the simulation did not change what it should not.</p></header>
+    <div class="grid g3" id="kpiCards"></div>
+  </div>
+</section>
+
+<!-- 11 ROADMAP -->
+<section id="roadmap" data-title="Project Roadmap">
+  <div class="wrap">
+    <header class="sec-head reveal"><div class="eyebrow"><b>11</b> Project Roadmap</div><h2>Eleven weeks, <span class="grad">seven milestones</span></h2><p class="lead">The team worked part-time over an 11-week term, in three phases.</p></header>
+    <div class="timeline" id="timeline">
+      <div class="tl reveal"><span class="wk">Week 2</span><b>Problem statement</b><span class="mute">Scenario, stakeholders and the scoped problem.</span></div>
+      <div class="tl reveal"><span class="wk">Week 4</span><b>Research</b><span class="mute">18 verified sources reviewed and mapped to design decisions.</span></div>
+      <div class="tl reveal"><span class="wk">Week 6</span><b>DPAD and ERD</b><span class="mute">Data structure and entity relationship diagram.</span></div>
+      <div class="tl reveal"><span class="wk">Week 7</span><b>Dataset</b><span class="mute">Synthetic dataset of 2,500 transactions.</span></div>
+      <div class="tl reveal"><span class="wk">Week 9</span><b>Dashboard</b><span class="mute">Interactive dashboard on the current-state data.</span></div>
+      <div class="tl reveal"><span class="wk">Week 10</span><b>KPIs</b><span class="mute">Five KPIs defined with formulas and targets.</span></div>
+      <div class="tl reveal"><span class="wk">Week 11</span><b>Final presentation</b><span class="mute">Prototype, simulation, report and presentation.</span></div>
+    </div>
+    <div class="phases reveal" style="grid-template-columns:repeat(3,1fr)">
+      <div class="phase"><small>Weeks 2 to 6</small><b>Planning &amp; Foundation</b><span class="mute small">Problem, research, data design.</span></div>
+      <div class="phase"><small>Weeks 7 to 13</small><b>Development &amp; Iteration</b><span class="mute small">Dataset, dashboard, solution, prototype, simulation.</span></div>
+      <div class="phase"><small>Weeks 14 to 15</small><b>Finalization &amp; Delivery</b><span class="mute small">Site, written report, final presentation.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 CHARTER -->
+<section id="charter" data-title="Project Charter">
+  <div class="wrap">
+    <header class="sec-head reveal"><div class="eyebrow"><b>12</b> Project Charter</div><h2>What we promised, <span class="grad">and what bounds it</span></h2></header>
+    <div class="grid g2">
+      <div class="card glow reveal"><div class="ic"><i data-lucide="target"></i></div><h3>Objective</h3><p>Build a low-cost, rule-based attribution solution so the founder knows where every sale comes from and spends on what works, with four goals: (1) know where every sale comes from, (2) spend on what works, (3) grow loyal repeat customers, (4) stay at a $0 budget with advice the founder can explain.</p></div>
+      <div class="card glow reveal"><div class="ic"><i data-lucide="crosshair"></i></div><h3>Success targets</h3><p>KPI 1 falls toward 10% or lower; KPI 2 and 3 rise; control KPIs 4 and 5 stay within natural variation. <b>Simulated result: KPI 1 reaches 11.4%, so the 10% target is not fully met</b>, although six months of 2026 are below 10%.</p></div>
+      <div class="card reveal"><div class="ic"><i data-lucide="box"></i></div><h3>Scope</h3><p>In: one online store, four channels, synthetic dataset, repeatable scoring, dashboard and KPIs on free tools. Out: ad-platform integrations, product formulation, supply chain, payments, new channels.</p></div>
+      <div class="card reveal"><div class="ic"><i data-lucide="list-checks"></i></div><h3>Assumptions</h3><ul class="clean" style="margin-top:8px"><li>Findings apply to one simulated brand.</li><li>Ad budgets stay fixed in the simulation.</li><li>Rules rest on general research, not tests in this shop.</li></ul></div>
+      <div class="card reveal"><div class="ic"><i data-lucide="wallet"></i></div><h3>Resources</h3><p><b>$0 budget.</b> Four students, part-time, using free tools: Python, pandas, HTML, CSS, JavaScript, Chart.js and GitHub Pages.</p></div>
+      <div class="card reveal"><div class="ic"><i data-lucide="triangle-alert"></i></div><h3>Risks and mitigations</h3><ul class="clean" style="margin-top:8px"><li><b>Synthetic data is not real.</b> Label it everywhere; plan a real pilot.</li><li><b>Optimistic survey rate.</b> Disclose the 44% assumption and a 25% sensitivity case.</li><li><b>Part-time team.</b> RACI matrix and weekly milestones.</li><li><b>Over-claiming.</b> Report limits and control KPIs.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 RACI -->
+<section id="raci" data-title="Responsibility Matrix">
+  <div class="wrap">
+    <header class="sec-head reveal"><div class="eyebrow"><b>13</b> Responsibility Matrix</div><h2>Everyone owns <span class="grad">something</span></h2><p class="lead">RACI: <b>R</b> Responsible, <b>A</b> Accountable, <b>C</b> Consulted, <b>I</b> Informed. Project manager: Akanksha Pippera. Status as recorded on November 7, 2026.</p></header>
+    <div class="raci reveal"><table id="raciT"><caption class="sr">RACI responsibility matrix</caption></table></div>
+    <div class="legend-i" style="margin-top:14px"><span><span class="r R">R</span> Responsible</span><span><span class="r A">A</span> Accountable</span><span><span class="r C">C</span> Consulted</span><span><span class="r I">I</span> Informed</span></div>
+  </div>
+</section>
+
+<!-- 14 APP -->
+<section id="app" data-title="Solution Application">
+  <div class="wrap">
+    <header class="sec-head reveal"><div class="eyebrow"><b>14</b> Solution Application</div><h2>The working <span class="grad">prototype</span></h2><p class="lead">This is our real prototype app, embedded. Try the Tag Builder, switch roles, adjust the Budget Advisor and open the before/after view.</p></header>
+    <div class="protobanner reveal"><i data-lucide="flask-conical"></i><span><b>Prototype, not a production system.</b> It runs as static files in your browser, stores data only in your browser (localStorage) and uses synthetic data.</span><a class="btn ghost sm" href="app.html" target="_blank" rel="noopener">Open prototype app <i data-lucide="external-link"></i></a><a class="btn ghost sm" href="dashboard.html" target="_blank" rel="noopener">Open dashboard <i data-lucide="external-link"></i></a></div>
+    <div class="device reveal"><div class="bar"><i></i><i></i><i></i><span>TrueSource prototype</span></div><iframe id="appFrame" title="TrueSource working prototype" data-src="app.html" loading="lazy"></iframe></div>
+    <div class="grid g2" style="margin-top:34px">
+      <div class="card reveal"><h3>Prototype vs production</h3><div class="tablewrap" style="margin-top:12px;max-height:none"><table class="t" style="min-width:0"><tr><th></th><th>Prototype (this site)</th><th>Production (roadmap)</th></tr>
+        <tr><td>Hosting</td><td>GitHub Pages, static</td><td>Same, or a small web host</td></tr>
+        <tr><td>Data</td><td>Synthetic JSON/Excel</td><td>The store's real orders</td></tr>
+        <tr><td>Storage</td><td>Browser localStorage</td><td>A managed database</td></tr>
+        <tr><td>Processing</td><td>JavaScript in the browser</td><td>Scheduled KPI job</td></tr>
+        <tr><td>Integrations</td><td>None</td><td>Store export; ad platforms out of scope</td></tr>
+        <tr><td>Users</td><td>Role views, no login</td><td>Authenticated founder access</td></tr></table></div></div>
+      <div class="card reveal"><h3>Try this</h3><ol class="steps" style="margin-top:12px"><li><div><b>Build a tag</b><span class="mute">Tag Builder: the form is prefilled; get a link and a scannable QR code.</span></div></li><li><div><b>Read the Budget Advisor</b><span class="mute">Move a threshold slider and watch rules A0 to A4 change.</span></div></li><li><div><b>Open before / after</b><span class="mute">See the five KPIs on one scale starting at zero.</span></div></li></ol></div>
+    </div>
+    <div class="shots"><figure class="reveal"><img src="tag.jpg" alt="Prototype Tag Builder with tracking link and QR code" loading="lazy"><figcaption>Tag Builder: each tag gets a tracking link and a QR code.</figcaption></figure><figure class="reveal"><img src="adv.jpg" alt="Prototype Budget Advisor with adjustable thresholds" loading="lazy"><figcaption>Budget Advisor with adjustable thresholds.</figcaption></figure><figure class="reveal"><img src="dashboard-preview.jpg" alt="Founder dashboard before and after view" loading="lazy"><figcaption>Founder dashboard, before and after view.</figcaption></figure></div>
+  </div>
+</section>
+
+<!-- 15 BENEFITS -->
+<section id="benefits" data-title="Benefits of the Solution">
+  <div class="wrap">
+    <header class="sec-head reveal"><div class="eyebrow"><b>15</b> Benefits of the Solution</div><h2>Value for <span class="grad">every stakeholder</span></h2></header>
+    <div class="grid g3">
+      <div class="card glow reveal"><div class="ic"><i data-lucide="chef-hat"></i></div><h4>Founder</h4><ul class="clean" style="margin-top:8px"><li>Sees every sale's source, or an honest "Unattributed"</li><li>Knows which channel pays back</li><li>Plain-English advice, no analyst needed</li></ul></div>
+      <div class="card glow reveal"><div class="ic"><i data-lucide="shopping-bag"></i></div><h4>Customers</h4><ul class="clean" style="margin-top:8px"><li>A single optional question</li><li>First-party data only; no cross-site tracking</li><li>No names, emails or payment data in the dataset</li></ul></div>
+      <div class="card glow reveal"><div class="ic"><i data-lucide="handshake"></i></div><h4>Channel partners</h4><ul class="clean" style="margin-top:8px"><li>Own link and code</li><li>Credit for the orders they drive</li><li>Fairer treatment of hard-to-track channels</li></ul></div>
+      <div class="card glow reveal"><div class="ic"><i data-lucide="wallet"></i></div><h4>Cost</h4><ul class="clean" style="margin-top:8px"><li>$0 software budget</li><li>Free static hosting, no servers</li></ul></div>
+      <div class="card glow reveal"><div class="ic"><i data-lucide="book-open-check"></i></div><h4>Explainability</h4><ul class="clean" style="margin-top:8px"><li>Five open rules; every limit adjustable</li><li>No black-box model</li></ul></div>
+      <div class="card glow reveal"><div class="ic"><i data-lucide="landmark"></i></div><h4>Credibility</h4><ul class="clean" style="margin-top:8px"><li>Evidence for every budget move</li><li>Honest limits and control KPIs</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 16 COMPARE -->
+<section id="compare" data-title="Original Data vs Improved Simulation">
+  <div class="wrap">
+    <header class="sec-head reveal"><div class="eyebrow"><b>16</b> Original Data vs Improved Simulation</div><h2>Before vs <span class="grad">after TrueSource</span></h2><p class="lead">Dataset 1 (2025, original) against Dataset 2 (2026, simulated). Both have 2,500 orders and 22 variables. Only two inputs changed, each tied to named research. Bars start at zero. Figures are calculated from the datasets, not typed.</p><p style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><span class="badge-syn"><i data-lucide="flask-conical"></i>Simulation, not real sales</span><button class="btn ghost sm" id="replay"><i data-lucide="rotate-ccw"></i>Replay animation</button></p></header>
+    <div class="cmp-grid" id="cmp"></div>
+    <div class="grid g3" id="valueRow" style="margin-top:22px"></div>
+    <div class="charts" style="margin-top:22px">
+      <div class="cc"><h4>Return on marketing spend by channel</h4><div class="sub">Profit &divide; marketing cost, full year.</div><div class="cbox"><canvas id="cb1" role="img" aria-label="Bar chart of return on marketing spend by channel before and after"></canvas></div>
+        <div class="notes"><div><b>Interpretation:</b> Paid social 1.97 &rarr; 2.90 and influencer 3.43 &rarr; 4.70; the farmers market barely moves (15.71 &rarr; 16.31).</div><div><b>Business value:</b> The two budgets that were cut earn more per dollar. Part of this is better credit, not new profit.</div></div></div>
+      <div class="cc"><h4>Unattributed revenue by month</h4><div class="sub">KPI 1, 2025 original vs 2026 simulated.</div><div class="cbox"><canvas id="cb2" role="img" aria-label="Line chart of unattributed revenue by month before and after"></canvas></div>
+        <div class="notes"><div><b>Interpretation:</b> The whole line moves down; November is still the highest month in 2026 (19.2%).</div><div><b>Business value:</b> The holiday peak is where the checkout question matters most.</div></div></div>
+    </div>
+    <h3 class="reveal" style="margin:40px 0 14px">The two simulation rules</h3>
+    <div class="grid g2">
+      <div class="card glow reveal"><span class="tag">Rule 1</span><h4 style="margin-top:10px">Checkout question recovers 44% of unattributed orders</h4><p>486 &rarr; 272 unattributed orders. Based on a 44.1% average online survey response rate (Wu, Zhao &amp; Fils-Aime, 2022).</p></div>
+      <div class="card glow reveal"><span class="tag v">Rule 2</span><h4 style="margin-top:10px">Budget Advisor cuts paid social and influencer budgets by 9%</h4><p>Paid social $4,555.06 &rarr; $4,145.10; influencer $1,529.55 &rarr; $1,391.89. The low end of McKinsey's 10 to 20% return lift on marketing spend (Bauer, Gordon &amp; Spillecke, n.d.). Profit is recalculated, never typed.</p></div>
+    </div>
+    <div class="honest reveal" style="margin-top:22px"><h4>Honest limits</h4><ul class="clean" style="margin-top:10px"><li>The 44% response rate is optimistic: a KnoCommerce guide calls 20% to 30% a good post-purchase rate (Viera, 2025). At 25% we estimate KPI 1 would be about 16%.</li><li>Budgets are fixed, so part of the KPI 3 gain is better attribution, not new profit.</li><li>The McKinsey evidence is mostly from large firms.</li><li>KPI 4 and KPI 5 are controls; their small changes are natural variation.</li><li>The charter target of 10% or lower for KPI 1 is not fully met (11.4%).</li><li>Dataset 2 is a single simulated run. A pilot with real tagged orders is the next step.</li></ul></div>
+  </div>
+</section>
+
+<!-- 17 ETHICS -->
+<section id="ethics" data-title="Ethical & Social Considerations">
+  <div class="wrap">
+    <header class="sec-head reveal"><div class="eyebrow"><b>17</b> Ethical &amp; Social Considerations</div><h2>Measure fairly, <span class="grad">collect lightly</span></h2></header>
+    <div class="grid g2">
+      <div class="card glow reveal"><div class="ic"><i data-lucide="lock-keyhole"></i></div><h3>Privacy</h3><p>TrueSource uses first-party data only: the promo code, the link and an optional checkout answer. It does not track people across sites. The dataset holds no names, emails or payment data, only anonymous customer IDs. The checkout question is voluntary and clearly worded; a real shop should say why it asks and let customers skip it.</p></div>
+      <div class="card glow reveal"><div class="ic"><i data-lucide="scale"></i></div><h3>Fairness and bias</h3><p>Attribution can be unfair to channels that are hard to track. Word of mouth and the farmers market have no digital trail, so a tagging-only view would undervalue them. They get QR and referral codes, and we report the Unattributed group openly. Influencers get their own link and code. A rule-based advisor is explainable, which avoids the hidden bias of a black-box model, and it only suggests what to test.</p></div>
+      <div class="card glow reveal"><div class="ic"><i data-lucide="badge-check"></i></div><h3>Honesty and inclusion</h3><p>All results come from synthetic data and a simulation, and every screen says so. The interface uses plain language and readable text, works on phones and needs no analytics training, so a solo founder with basic digital skills can use it.</p></div>
+      <div class="card glow reveal"><div class="ic"><i data-lucide="leaf"></i></div><h3>Sustainability</h3><p>The system runs on free static hosting with no servers, which keeps cost and energy use low. Helping a small business avoid wasted ad spend supports its long-term survival.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 18 LESSONS -->
+<section id="lessons" data-title="Lessons Learned & Team Reflection">
+  <div class="wrap">
+    <header class="sec-head reveal"><div class="eyebrow"><b>18</b> Lessons Learned &amp; Team Reflection</div><h2>What we would <span class="grad">tell the next team</span></h2></header>
+    <div class="two">
+      <div class="reveal"><h3>Major decisions and revisions</h3><ol class="steps" style="margin-top:14px">
+        <li><div><b>Cut a sixth KPI</b><span class="mute">UTM tagging coverage went; five KPIs that map directly to the problem stayed.</span></div></li>
+        <li><div><b>Grew the dataset from 17 to 22 variables</b><span class="mute">Added region, device, campaign, lifetime orders and session duration.</span></div></li>
+        <li><div><b>Rebuilt the "after" dataset</b><span class="mute">The first version used assumptions. We rebuilt it from named research, changed only inputs, and recalculated every KPI. Headline results fell (KPI 1 from 6.1% to 11.4%) but became honest.</span></div></li>
+        <li><div><b>Photos out of the dashboard, in the prototype</b><span class="mute">Team feedback; we also restored the guided walk-through tutorial.</span></div></li>
+        <li><div><b>Plain rules over machine learning</b><span class="mute">Readable, changeable and defensible.</span></div></li></ol></div>
+      <div class="reveal"><h3>Key takeaways</h3><div class="quote" style="margin:16px 0 22px">A data product is only as good as its tagging discipline.</div><ul class="clean"><li>Simple, open rules are easier to defend than clever models.</li><li>Honest limits make a result more credible.</li><li>A control KPI that stays flat is evidence the simulation is sound.</li></ul>
+        <h3 style="margin-top:28px">Group dynamics</h3><p style="margin-top:10px">Part-time over an 11-week term. The project manager, Akanksha Pippera, set scope, the charter and milestones; the other three members shared research, data, analysis and documentation. A RACI matrix gave each deliverable a clear owner.</p>
+        <h3 style="margin-top:28px">AI use</h3><p style="margin-top:10px">The team used Claude (Anthropic) as a support tool for source summaries, dataset and workbook generation from our approved rules, charts and drafting. We chose the project, KPIs and design, directed the AI, checked the numbers and are responsible for the content.</p></div>
+    </div>
+    <div class="grid g4" style="margin-top:34px">
+      <div class="card reveal"><div class="ic"><i data-lucide="user-round"></i></div><h4>Akanksha Pippera</h4><p>Project manager</p></div>
+      <div class="card reveal"><div class="ic"><i data-lucide="user-round"></i></div><h4>Thanmayi Varma</h4><p>Team member</p></div>
+      <div class="card reveal"><div class="ic"><i data-lucide="user-round"></i></div><h4>Navya Sri Vadlakonda</h4><p>Team member</p></div>
+      <div class="card reveal"><div class="ic"><i data-lucide="user-round"></i></div><h4>Lahari Punjala</h4><p>Team member</p></div>
+    </div>
+    <div class="card glow reveal" style="margin-top:26px"><h3>Next steps</h3><ol class="steps" style="margin-top:14px"><li><div><b>Pilot</b><span class="mute">Three months of real UTM links, QR codes and the checkout question; measure the real response rate.</span></div></li><li><div><b>Real data</b><span class="mute">Replace synthetic data with the store's orders and re-check the unattributed share.</span></div></li><li><div><b>Review</b><span class="mute">Revisit advisor thresholds with the founder each quarter.</span></div></li><li><div><b>Partnerships</b><span class="mute">Explore partnerships with the influencers and markets that already carry codes.</span></div></li><li><div><b>Test a model, only if justified</b><span class="mute">If enough real data exists, test whether a learned model beats the simple rules.</span></div></li></ol></div>
+  </div>
+</section>
+
+<!-- 19 APPENDIX -->
+<section id="appendix" data-title="Appendix / Extra Resources">
+  <div class="wrap">
+    <header class="sec-head reveal"><div class="eyebrow"><b>19</b> Appendix / Extra Resources</div><h2>Reports, data and <span class="grad">references</span></h2></header>
+    <div class="card reveal"><h4>Downloads</h4><div class="dl" style="margin-top:14px">
+      <a class="btn ghost" href="TrueSource_MRP_Case_Study_Report.pdf" target="_blank" rel="noopener"><i data-lucide="file-text"></i>Case study report (PDF)</a>
+      <a class="btn ghost" href="TrueSource_Simulation_of_Improvements_Report.pdf" target="_blank" rel="noopener"><i data-lucide="file-text"></i>Simulation report (PDF)</a>
+      <a class="btn ghost" href="TrueSource_Dataset2_Simulation.xlsx" download><i data-lucide="file-spreadsheet"></i>Datasets and KPI workbook (Excel)</a>
+      <a class="btn ghost" href="app.html" target="_blank" rel="noopener"><i data-lucide="app-window"></i>Prototype app</a>
+      <a class="btn ghost" href="dashboard.html" target="_blank" rel="noopener"><i data-lucide="layout-dashboard"></i>Team dashboard</a>
+      <a class="btn ghost" href="site-data.js" download><i data-lucide="database"></i>Site dataset (JS)</a></div></div>
+    <div class="grid g2" style="margin-top:22px">
+      <div class="card reveal"><h4>KPI formulas</h4><div class="tablewrap" style="margin-top:12px;max-height:none"><table class="t" style="min-width:0"><tr><th>KPI</th><th>Formula</th></tr><tr><td>1 Unattributed revenue rate</td><td>Net revenue of Unattributed orders / all net revenue</td></tr><tr><td>2 Channel profit efficiency</td><td>Sum of profit / number of orders</td></tr><tr><td>3 Marketing return on spend</td><td>Sum of profit / sum of marketing cost, paid social, influencer and farmers market pooled</td></tr><tr><td>4 Discount give-away rate</td><td>(Gross &minus; net revenue) / gross revenue</td></tr><tr><td>5 Repeat customer rate</td><td>Repeat orders / all orders</td></tr></table></div></div>
+      <div class="card reveal"><h4>Free tool stack</h4><div class="pill-row"><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">numpy</span><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag v">GSAP</span><span class="tag v">ScrollTrigger</span><span class="tag g">Chart.js</span><span class="tag g">Lucide</span><span class="tag a">GitHub Pages</span></div><h4 style="margin-top:22px">Presentation Mode keys</h4><p class="small" style="margin-top:6px">&larr; / &rarr; or Page Up / Page Down: previous / next. Home / End: first / last. 1 to 6: jump to a slide. Esc: exit.</p></div>
+    </div>
+    <div class="card reveal" style="margin-top:22px"><h4>Dataset 1 rules (12) and Dataset 2 rules (2) with sources</h4><div class="tablewrap" style="margin-top:12px;max-height:420px"><table class="t" id="rulesT"></table></div></div>
+    <div class="grid g2" style="margin-top:22px"><div class="card diagram reveal" data-zoom="ea.jpg" tabindex="0" role="button" aria-label="Open enterprise architecture diagram"><h4>Enterprise architecture diagram</h4><img src="ea.jpg" alt="Enterprise architecture diagram" loading="lazy"></div><div class="card diagram reveal" data-zoom="erd.jpg" tabindex="0" role="button" aria-label="Open entity relationship diagram"><h4>Entity relationship diagram (ERD)</h4><img src="erd.jpg" alt="Entity relationship diagram" loading="lazy"></div></div>
+    <div class="card reveal" style="margin-top:22px"><h4>References</h4><ul class="refs" id="refs" style="margin-top:10px"></ul></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><p>TrueSource &middot; Master's Research Project, Scenario 5 &middot; Information Systems, Saint Louis University</p><p>Akanksha Pippera &middot; Thanmayi Varma &middot; Navya Sri Vadlakonda &middot; Lahari Punjala &middot; Instructor: Dr. Tatiana Cardona</p><p style="margin-top:8px">All data on this site is synthetic. The application is a prototype, not a production system.</p></div></footer>
+
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Full-size diagram"><button class="btn primary sm" id="lbClose"><i data-lucide="x"></i>Close</button><img alt="Full-size diagram" id="lbImg"></div>
+
+<!-- PRESENTATION MODE -->
+<div id="pres" role="dialog" aria-modal="true" aria-label="Presentation Mode">
+  <div class="pbar"><div class="ptitle"><i data-lucide="presentation"></i><span>TrueSource &middot; Presentation</span></div><div class="plinks"><a class="btn ghost sm" href="app.html" target="_blank" rel="noopener"><i data-lucide="app-window"></i>Prototype app</a><a class="btn ghost sm" href="dashboard.html" target="_blank" rel="noopener"><i data-lucide="layout-dashboard"></i>Dashboard</a><button class="btn ghost sm" id="pClose"><i data-lucide="x"></i>Exit (Esc)</button></div></div>
+  <div class="pprog" id="pProg" role="tablist" aria-label="Slides"></div>
+  <div class="pstage" id="pStage">
+    <article class="slide on" data-t="Problem Overview">
+      <div class="sno">1 &middot; Problem Overview</div><h2>The founder cannot see <span class="grad">where sales come from</span></h2>
+      <div class="cols"><div class="card"><div class="big grad">19.4%</div><p class="lg">of 2,500 orders have no channel</p></div><div class="card"><div class="big grad">21.3%</div><p class="lg">of net revenue is unexplained</p></div><div class="card"><div class="big grad">68% / 21%</div><p class="lg">paid social: share of cost vs share of profit</p></div></div>
+      <p class="lg" style="margin-top:22px">Spend and Pray sells through four channels into one store with no source field, so the budget is set by gut feeling.</p>
+    </article>
+    <article class="slide" data-t="Dataset and Rules">
+      <div class="sno">2 &middot; Dataset and Rules</div><h2>Synthetic data, <span class="grad">built on sourced rules</span></h2>
+      <div class="cols"><div class="card"><div class="big grad">2 &times; 2,500</div><p class="lg">orders, 22 variables each: 2025 original and 2026 simulated</p></div><div class="card"><div class="big grad">12 + 2</div><p class="lg">sourced generation rules, plus two simulation changes</p></div><div class="card"><div class="big grad">0 errors</div><p class="lg">profit, gross, net and unique-ID checks pass on every row</p></div></div>
+      <div class="card" style="margin-top:18px;text-align:center"><img src="erd.jpg" alt="Entity relationship diagram of the dataset" style="max-height:220px;width:auto;margin:auto;border-radius:10px"></div>
+      <p class="lg" style="margin-top:18px"><span class="badge-syn">Synthetic</span> Simulation rules: the checkout question recovers 44% of unattributed orders; the advisor cuts paid social and influencer budgets by 9%.</p>
+    </article>
+    <article class="slide" data-t="Dashboard Insights">
+      <div class="sno">3 &middot; Dashboard Insights</div><h2>Where the money <span class="grad">does and does not pay back</span></h2>
+      <div class="cols"><div class="card"><h4>Share of cost vs profit, 2025</h4><div class="pc"><canvas id="pc1" role="img" aria-label="Cost share versus profit share by channel, 2025"></canvas></div></div><div class="card"><h4>Unattributed revenue by month</h4><div class="pc"><canvas id="pc2" role="img" aria-label="Unattributed revenue by month, 2025 and 2026"></canvas></div></div></div>
+      <ul class="clean lg" style="margin-top:18px"><li>Paid social: 68% of cost, 21% of profit.</li><li>Untracked channels bring the most repeat customers (farmers market 57.0%, word of mouth 48.1%).</li><li>Unattributed revenue peaks in February and November.</li></ul>
+      <p class="lg" style="margin-top:14px"><a class="btn primary" href="dashboard.html" target="_blank" rel="noopener"><i data-lucide="layout-dashboard"></i>Open the live dashboard</a></p>
+    </article>
+    <article class="slide" data-t="Proposed Solution">
+      <div class="sno">4 &middot; Proposed Solution</div><h2>TrueSource: <span class="grad">tag, trace, measure, decide</span></h2>
+      <div class="cols"><div class="card"><div class="ic"><i data-lucide="qr-code"></i></div><h4>Tag</h4><p>UTM links, QR and promo codes, referral codes per channel.</p></div><div class="card"><div class="ic"><i data-lucide="git-merge"></i></div><h4>Trace</h4><p>Checkout question and Channel Resolver credit every order, or say "Unattributed".</p></div><div class="card"><div class="ic"><i data-lucide="chart-no-axes-combined"></i></div><h4>Measure</h4><p>KPI engine and dashboard: five KPIs by channel and month.</p></div><div class="card"><div class="ic"><i data-lucide="lightbulb"></i></div><h4>Decide</h4><p>Budget Advisor, five open rules A0 to A4. No machine learning.</p></div></div>
+      <div class="card" style="margin-top:18px;text-align:center"><img src="ea.jpg" alt="TrueSource enterprise architecture diagram" style="max-height:190px;width:auto;margin:auto;border-radius:10px"></div>
+      <p class="lg" style="margin-top:18px">Roles: Founder, Customer, Channel Partner. A working prototype runs on GitHub Pages at $0.</p>
+      <p class="lg" style="margin-top:14px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn primary" href="app.html" target="_blank" rel="noopener"><i data-lucide="app-window"></i>Open the prototype app</a><a class="btn ghost" href="dashboard.html" target="_blank" rel="noopener"><i data-lucide="layout-dashboard"></i>Open the dashboard</a></p>
+    </article>
+    <article class="slide" data-t="Original vs Improved Data">
+      <div class="sno">5 &middot; Original vs Improved Data</div><h2>Before vs after, <span class="grad">in simulation</span></h2>
+      <div class="cols"><div class="card"><h4>KPI results, 2025 vs 2026</h4><div class="pc" style="height:320px"><canvas id="pc3" role="img" aria-label="Five KPI values before and after"></canvas></div></div><div class="card"><div id="pcmp"></div></div></div>
+      <p class="lg" style="margin-top:18px">KPI 4 and 5 are controls and stay flat. This is a simulation, not real sales. <a href="dashboard.html" target="_blank" rel="noopener">See it in the dashboard</a>.</p>
+    </article>
+    <article class="slide" data-t="Conclusion">
+      <div class="sno">6 &middot; Conclusion</div><h2>An honest, <span class="grad">believable result</span></h2>
+      <div class="cols"><div class="card"><div class="big grad">&minus;46%</div><p class="lg">unattributed revenue (21.3% to 11.4%)</p></div><div class="card"><div class="big grad">+29.9%</div><p class="lg">return on marketing spend (3.56 to 4.63)</p></div><div class="card"><div class="big grad">$0</div><p class="lg">budget, open rules, explainable advice</p></div></div>
+      <p class="lg" style="margin-top:22px"><b>Limits:</b> synthetic data, optimistic 44% response rate, fixed budgets, one simulated run. The 10% target is not fully met (11.4%).</p><p class="lg" style="margin-top:10px"><b>Next:</b> a pilot with real tagged orders.</p>
+    </article>
+  </div>
+  <div class="pfoot"><div class="hint">Keys: &larr; &rarr; navigate &middot; 1 to 6 jump &middot; Esc exit</div><div class="pseglist" id="pSeg" aria-hidden="true"></div><div class="pnav"><span id="pCount" class="mute small" aria-live="polite"></span><button class="btn ghost sm" id="pPrev"><i data-lucide="chevron-left"></i>Previous</button><button class="btn primary sm" id="pNext">Next<i data-lucide="chevron-right"></i></button></div></div>
+</div>
+
+<script src="lib-gsap.js" defer></script>
+<script src="lib-scrolltrigger.js" defer></script>
+<script src="lib-scrollto.js" defer></script>
+<script src="lib-lucide.js" defer></script>
+<script src="lib-chart.js" defer></script>
+<script src="site-data.js" defer></script>
+<script src="site-core.js" defer></script>
+<script src="site-content.js" defer></script>
+<script src="site-dashboard.js" defer></script>
+<script src="site-compare.js" defer></script>
+<script src="site-arch.js" defer></script>
+<script src="site-present.js" defer></script>
+<script src="site-main.js" defer></script>
+</body>
+</html>
