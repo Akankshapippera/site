@@ -63,3 +63,10 @@ Click **Presentation Mode** in the header. Six slides: Problem Overview, Dataset
 ## Honest limits (also stated on the site)
 
 The datasets are synthetic and Dataset 2 is a single simulated run. The 44% checkout response rate is the optimistic end of the research range. Ad budgets are assumed fixed, so part of the KPI 3 gain is better attribution, not new profit. KPI 4 and 5 are controls. The charter target of 10% or lower for KPI 1 is not fully met (11.4%).
+
+## Live links
+
+- Prototype app (includes the Before vs After dashboard and a guided tutorial): https://akankshapippera.github.io/truesource-app/
+- Standalone Before vs After dashboard: https://akankshapippera.github.io/truesource-dashboard/
+
+The site's buttons open these live links. The copy of the app inside this folder (`app.html`) is only used for the embedded preview in section 14.
