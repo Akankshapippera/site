@@ -24,20 +24,20 @@
     {id:'p1', r:2, x:305, w:165, t:'Channel Resolver', s:'Tag, answer, fallback', d:'Assigns each order a channel in a fixed order: tag or code first, then the checkout answer, then an honest "Unattributed".'},
     {id:'p2', r:2, x:480, w:165, t:'KPI engine', s:'JS + pandas', d:'Calculates the five KPIs by channel and by month. Python and pandas generate and check the datasets offline; JavaScript recalculates in the browser with the same formulas.'},
     {id:'p3', r:2, x:655, w:165, t:'Rule engine', s:'Advisor rules A0 to A4', d:'Five open if-then rules. No machine learning, so every rule can be read, changed and explained.'},
-    {id:'d0', r:3, x:130, w:250, t:'Datasets 1 and 2', s:'Synthetic JSON and Excel', d:'Dataset 1 (2025, original) and Dataset 2 (2026, simulated): 2,500 orders and 22 variables each. A JSON and Excel dataset stands in for a database. All synthetic.'},
+    {id:'d0', r:3, x:130, w:250, t:'Data store', s:'Database or form service', d:'Target architecture: a database or form service saves every order, UTM tag and checkout answer, because a static GitHub Pages site cannot save them on its own. The KPI engine reads from it. In this prototype the same role is played by the synthetic Dataset 1 (2025) and Dataset 2 (2026) files, 2,500 orders and 22 variables each, plus browser storage.'},
     {id:'d1', r:3, x:390, w:210, t:'Tag library + orders', s:'Browser localStorage', d:'Tags and orders created in the prototype are saved in your browser only, and added to the same calculations.'},
     {id:'d2', r:3, x:610, w:210, t:'Data model', s:'Customers, Channels, Codes', d:'One fact table (Sales_Transactions) and four lookup tables: Customers, Channels, Promo_Codes, Campaigns.'},
     {id:'a0', r:4, x:130, w:165, t:'Five KPIs', s:'By channel and month', d:'Unattributed revenue rate, profit per order, marketing return on spend, discount give-away rate and repeat customer rate.'},
     {id:'a1', r:4, x:305, w:165, t:'Budget Advisor', s:'Adjustable thresholds', d:'Applies rules A0 to A4 to the same numbers and gives plain-English suggestions to test. Sliders change each limit.'},
     {id:'a2', r:4, x:480, w:165, t:'Seasonal Planner', s:'Busy months by channel', d:'Shows when each channel is busiest so budgets and tagging effort can be planned ahead of peak months.'},
     {id:'a3', r:4, x:655, w:165, t:'Loyalty Radar', s:'Repeat customers', d:'Shows which channels bring repeat customers, protecting hard-to-track channels such as the farmers market and word of mouth.'},
-    {id:'g0', r:5, x:130, w:165, t:'GitHub Pages', s:'Free static hosting', d:'The whole prototype and this site are static files on free hosting. No server, no paid backend.'},
+    {id:'g0', r:5, x:130, w:165, t:'GitHub Pages', s:'Free static hosting', d:'The prototype front end and this site are static files on free hosting. Static hosting cannot save checkout answers, so the data store above is a separate component.'},
     {id:'g1', r:5, x:305, w:165, t:'Chart.js + QR library', s:'Bundled with the app', d:'Open-source libraries for charts and QR codes, shipped with the app files.'},
     {id:'g2', r:5, x:480, w:165, t:'Store order export', s:'Roadmap: real data', future:1, d:'Roadmap, not in the prototype: loading the store\'s real orders in place of synthetic data during the pilot.'},
     {id:'g3', r:5, x:655, w:165, t:'Ad-platform APIs', s:'Out of scope', future:1, d:'Out of scope for this project. Ad-platform integrations are not part of the prototype or the planned pilot.'}
   ];
   var LAYER = {u:'Users', f:'Frontend', p:'Processing', d:'Data', a:'Analytics', g:'Integrations & hosting'};
-  var EDGES = [['u0','f0'],['u0','f2'],['u1','f1'],['u2','f3'],['f0','p0'],['f1','p1'],['p0','p1'],['p1','p2'],['p2','p3'],['p0','d1'],['p1','d0'],['p2','a0'],['p3','a1'],['d0','a2'],['d2','a3'],['a0','f2'],['g2','d0','f'],['g0','f3','f']];
+  var EDGES = [['u0','f0'],['u0','f2'],['u1','f1'],['u2','f3'],['f0','p0'],['f1','p1'],['p0','p1'],['p1','p2'],['p2','p3'],['p0','d1'],['p0','d0'],['p1','d0'],['d0','p2'],['p2','a0'],['p3','a1'],['d0','a2'],['d2','a3'],['a0','f2'],['g2','d0','f'],['g0','f3','f']];
   var SEC = {x:850, y:108, w:140, h:372, d:'Security and privacy are by design. First-party data only (promo code, link, optional checkout answer). No names, emails or payment data in the dataset, only anonymous customer IDs. No cross-site tracking. The checkout question is voluntary. Data created in the prototype stays in the user\'s browser. Hosting is served over HTTPS by GitHub Pages.'};
 
   var host = $('#archHost');

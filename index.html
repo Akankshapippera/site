@@ -278,10 +278,10 @@
     <div class="grid g4">
       <div class="card glow reveal"><span class="tag">Business</span><h4 style="margin-top:12px">Actors and process</h4><p>Solo founder, customers, channel contributors. Five steps: tag each channel, customers order, tag captured at checkout, founder reviews the weekly dashboard, founder makes a budget decision.</p></div>
       <div class="card glow reveal"><span class="tag v">Data</span><h4 style="margin-top:12px">Entities and KPIs</h4><p>Sales_Transactions, Customers, Channels, Promo_Codes, Campaigns; tagging data (UTM links, QR and promo codes, referral codes, fallback answers) and five derived KPIs.</p></div>
-      <div class="card glow reveal"><span class="tag g">Application</span><h4 style="margin-top:12px">Capture to advice</h4><p>Universal Capture Layer and checkout fallback feed the KPI engine, which feeds the dashboard, Budget Advisor, Seasonal Planner and Loyalty Radar.</p></div>
-      <div class="card glow reveal"><span class="tag a">Technology</span><h4 style="margin-top:12px">Free stack</h4><p>Python and pandas, JSON and Excel, HTML, CSS and JavaScript, Chart.js, a QR generator, GitHub Pages and a web browser.</p></div>
+      <div class="card glow reveal"><span class="tag g">Application</span><h4 style="margin-top:12px">Capture to advice</h4><p>Universal Capture Layer and checkout fallback capture each order at its source and save it to the data store. The KPI engine reads the store and feeds the dashboard, Budget Advisor, Seasonal Planner and Loyalty Radar.</p></div>
+      <div class="card glow reveal"><span class="tag a">Technology</span><h4 style="margin-top:12px">Free stack</h4><p>Python and pandas, a database or form service that stores orders and checkout answers, HTML, CSS and JavaScript, Chart.js, a QR generator, GitHub Pages (static front end only) and a web browser.</p></div>
     </div>
-    <div class="card diagram reveal" data-zoom="ea.jpg" tabindex="0" role="button" aria-label="Open the full enterprise architecture diagram" style="margin-top:22px"><img src="ea.jpg" alt="TrueSource enterprise architecture diagram" loading="lazy"></div><p class="small mute" style="margin-top:8px">Our enterprise architecture diagram. Click to open full size.</p>
+    <div class="card diagram reveal" data-zoom="ea.jpg" tabindex="0" role="button" aria-label="Open the full enterprise architecture diagram" style="margin-top:22px"><img src="ea.jpg" alt="TrueSource enterprise architecture diagram" loading="lazy"></div><p class="small mute" style="margin-top:8px">Our enterprise architecture diagram. Data flows from capture (UTM links, checkout question) into a data store, then to the KPI engine and dashboard. Click to open full size.</p>
     <div class="card reveal" style="margin-top:22px"><h4>Roadmap</h4><div class="phases" id="prod">
       <div class="phase now"><small>Now</small><b>Prototype</b><span class="mute small">Static app, synthetic data, rule-based advisor.</span></div>
       <div class="phase"><small>Next</small><b>Pilot tagging</b><span class="mute small">Real UTM links, QR codes and referral codes on live orders.</span></div>
@@ -317,9 +317,10 @@
 <!-- 11 ROADMAP -->
 <section id="roadmap" data-title="Project Roadmap">
   <div class="wrap">
-    <header class="sec-head reveal"><div class="eyebrow"><b>11</b> Project Roadmap</div><h2>Eleven weeks, <span class="grad">seven milestones</span></h2><p class="lead">The team worked part-time over an 11-week term, in three phases.</p></header>
+    <header class="sec-head reveal"><div class="eyebrow"><b>11</b> Project Roadmap</div><h2>Eleven weeks, <span class="grad">eight milestones</span></h2><p class="lead">The team worked part-time over an 11-week term, in three phases.</p></header>
     <div class="timeline" id="timeline">
       <div class="tl reveal"><span class="wk">Week 2</span><b>Problem statement</b><span class="mute">Scenario, stakeholders and the scoped problem.</span></div>
+      <div class="tl reveal"><span class="wk">Week 4</span><b>Project charter</b><span class="mute">Charter v1.0 approved and submitted on September 26, 2026.</span></div>
       <div class="tl reveal"><span class="wk">Week 4</span><b>Research</b><span class="mute">18 verified sources reviewed and mapped to design decisions.</span></div>
       <div class="tl reveal"><span class="wk">Week 6</span><b>DPAD and ERD</b><span class="mute">Data structure and entity relationship diagram.</span></div>
       <div class="tl reveal"><span class="wk">Week 7</span><b>Dataset</b><span class="mute">Synthetic dataset of 2,500 transactions.</span></div>
@@ -369,7 +370,7 @@
       <div class="card reveal"><h3>Prototype vs production</h3><div class="tablewrap" style="margin-top:12px;max-height:none"><table class="t" style="min-width:0"><tr><th></th><th>Prototype (this site)</th><th>Production (roadmap)</th></tr>
         <tr><td>Hosting</td><td>GitHub Pages, static</td><td>Same, or a small web host</td></tr>
         <tr><td>Data</td><td>Synthetic JSON/Excel</td><td>The store's real orders</td></tr>
-        <tr><td>Storage</td><td>Browser localStorage</td><td>A managed database</td></tr>
+        <tr><td>Storage</td><td>Browser localStorage and data files</td><td>A database or form service that saves orders and checkout answers (a static GitHub Pages site cannot)</td></tr>
         <tr><td>Processing</td><td>JavaScript in the browser</td><td>Scheduled KPI job</td></tr>
         <tr><td>Integrations</td><td>None</td><td>Store export; ad platforms out of scope</td></tr>
         <tr><td>Users</td><td>Role views, no login</td><td>Authenticated founder access</td></tr></table></div></div>
